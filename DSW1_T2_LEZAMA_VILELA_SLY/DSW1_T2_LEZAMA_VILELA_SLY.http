@@ -1,0 +1,6 @@
+@DSW1_T2_LEZAMA_VILELA_SLY_HostAddress = http://localhost:5182
+
+GET {{DSW1_T2_LEZAMA_VILELA_SLY_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
